@@ -1,0 +1,19 @@
+# Secrets and credentials
+.streamlit/secrets.toml
+.env
+*.pyc
+__pycache__/
+client_secrets.json
+
+# Virtual environments
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Data files
+*.csv
+*.xlsx
+data/
