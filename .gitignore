@@ -15,5 +15,6 @@ env/
 
 # Data files
 *.csv
+*.json
 *.xlsx
 data/
